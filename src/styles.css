@@ -1,0 +1,62 @@
+@font-face {
+    font-family: "Space Grotesk";
+    src: url("./SpaceGrotesk-VariableFont_wght.ttf") format("truetype");
+}
+
+:root{
+    --bg-color: #D9F0FF;
+    --component-bg: #A3D5FF;
+    --component-color: #83C9F4;
+    --font-color: #40434e;
+    --high-priority: #aa1e1e;
+    --medium-priority: #e67c67;
+    --low-priority: #69f69f;
+    --white: #FFFFFF;
+
+    --font: "Space Grotesk", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    --pad: 24px;
+    --margin: 16px;
+    --less-gap: 8px;
+    --gap: 16px;
+    --more-gap: 24px;
+    --border: 10px;   
+}
+
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+img{
+    display: block;
+    max-inline-size: 100%;
+}
+
+button{
+    cursor: pointer;
+    font: inherit;
+    border: 0;
+    outline: none;
+    background-color: var(--component-bg);
+    height: 64px;
+
+}
+
+body{
+    background-color: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: var(--font);
+}
+
+header{
+    padding: var(--pad);
+    display: flex;
+    justify-content: center;
+    gap: var(--more-gap);
+    background-color: var(--component-bg);
+}
